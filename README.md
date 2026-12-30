@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I’m TukorI 👋
 
-<!--
-**TukorI/TukorI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical, privacy-friendly Android and web apps for everyday problems that most tools overlook.
 
-Here are some ideas to get you started:
+My goal is to keep my apps clean, offline-ready, ad-free, and open-source on GitHub without forced accounts or tracking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+* **[PawLens](https://github.com/TukorI/pawlens-android)** – Offline-first Android app for pet behavior, health records, toxic food checks, and nutrition calculators.
+* **[HourCost](https://github.com/TukorI/HourCost)** – Privacy-first 72h impulse-buy cooling vault for Android that converts prices into real work hours.
+* **[Ivy Libre](https://github.com/TukorI/ivy-libre)** – Privacy-first, de-googled web app (PWA) fork of Ivy Wallet for offline personal finance & budgeting.
+* **[Kalendarium](https://github.com/TukorI/kalendarium)** – Minimalist dark-mode Android calendar with DAVx⁵ and CalDAV support — zero tracking.
+* **[Mailis](https://github.com/TukorI/mailis)** – Privacy-focused, iOS-style open-source email client for Android with PGP encryption.
+
+---
+
+### Support
+
+All apps remain free and open-source. If one of these tools helps you in everyday life, your support directly helps cover development time, testing across devices, and building new practical tools for everyone:
+
+<a href="https://buymeacoffee.com/tukori">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
+</a>
