@@ -1,5 +1,5 @@
+<img width="3456" height="1152" alt="banner" src="https://github.com/user-attachments/assets/98ca4430-0570-47a0-b7a3-1c673c4a0090" />
 ### Hi, I’m TukorI 👋
-
 I build practical, privacy-friendly Android and web apps for everyday problems that most tools overlook.
 
 My goal is to keep my apps clean, offline-ready, ad-free, and open-source on GitHub without forced accounts or tracking.
